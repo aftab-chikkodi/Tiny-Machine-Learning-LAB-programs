@@ -1,0 +1,16 @@
+file,actual,predicted,predicted_score,STOP_score,correct
+silence_4.wav,silence,_silence_,0.5234375,0.21484375,True
+26e573a9_nohash_0.wav,unknown,_unknown_,0.99609375,0.0,True
+silence_2.wav,silence,_silence_,0.5390625,0.20703125,True
+7e6bd776_nohash_2.wav,stop,stop,0.9921875,0.9921875,True
+silence_0.wav,silence,_silence_,0.57421875,0.19140625,True
+421ed23f_nohash_0.wav,stop,stop,0.94921875,0.94921875,True
+d0faf7e4_nohash_3.wav,unknown,stop,0.90625,0.90625,False
+80b8eab4_nohash_0.wav,unknown,_unknown_,0.546875,0.4453125,True
+a9b574b3_nohash_0.wav,stop,stop,0.99609375,0.99609375,True
+eb609143_nohash_0.wav,stop,stop,0.99609375,0.99609375,True
+silence_1.wav,silence,_silence_,0.6015625,0.1875,True
+25132942_nohash_3.wav,unknown,_unknown_,0.98046875,0.01953125,True
+b49caed3_nohash_3.wav,unknown,_unknown_,0.99609375,0.00390625,True
+6d2d3b0d_nohash_1.wav,stop,stop,0.99609375,0.99609375,True
+silence_3.wav,silence,_silence_,0.47265625,0.23828125,True

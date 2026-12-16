@@ -1,0 +1,19 @@
+{
+  "input_shape": [
+    1,
+    96,
+    96,
+    3
+  ],
+  "mobilenetv2_alpha": 0.35,
+  "quantization": "full int8",
+  "tflite_size_kb": 635.27,
+  "under_1mb": true,
+  "float_test_accuracy": 0.8583,
+  "int8_test_accuracy": 0.8,
+  "selected_threshold": 0.5,
+  "test_precision_at_threshold": 0.8644,
+  "test_recall_at_threshold": 0.85,
+  "head_training_seconds": 105.9,
+  "fine_tuning_seconds": 55.1
+}

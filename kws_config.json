@@ -1,0 +1,40 @@
+{
+  "labels": [
+    "_silence_",
+    "_unknown_",
+    "stop"
+  ],
+  "stop_index": 2,
+  "stop_threshold": 0.35981976985931396,
+  "threshold_selection": "validation F2 score; frozen before test evaluation",
+  "sample_rate": 16000,
+  "clip_samples": 16000,
+  "frame_length_samples": 480,
+  "frame_step_samples": 320,
+  "fft_length": 512,
+  "num_frames": 49,
+  "num_mel_bins": 40,
+  "num_mfcc": 10,
+  "mel_low_hz": 20.0,
+  "mel_high_hz": 4000.0,
+  "window": "hann",
+  "power_spectrum_exponent": 2,
+  "log_epsilon": 1e-06,
+  "mfcc_function": "tf.signal.mfccs_from_log_mel_spectrograms (TensorFlow DCT-II implementation)",
+  "mfcc_mean": -3.287471294403076,
+  "mfcc_std": 17.939586639404297,
+  "input_shape": [
+    1,
+    49,
+    10,
+    1
+  ],
+  "input_scale": 0.03553947061300278,
+  "input_zero_point": 61,
+  "output_scale": 0.00390625,
+  "output_zero_point": -128,
+  "model_size_bytes": 47984,
+  "test_accuracy_int8": 0.989010989010989,
+  "test_stop_misses_at_threshold": 2,
+  "test_false_alarms_at_threshold": 4
+}
